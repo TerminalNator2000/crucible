@@ -6,6 +6,8 @@
 
 **Crucible** is a standalone, local-first, project-agnostic **QA & Output-Verification Web Application**. Point it at any software project — your own codebase, a contractor's delivery, an AI-generated build, or a running HTTP service — and Crucible deterministically detects build/test failures, static/type errors, secret & PII leaks, **wrong output** (code that runs without crashing yet violates schemas, goldens, rules, or invariants), and **reward hacking** (tampered or weakened tests hiding real failures).
 
+**▶ Watch the training video:** [Crucible — Training & Overview: The QA Tool That Catches AI Models Gaming Their Tests](https://www.youtube.com/watch?v=ONja7xLxe60) *(6 min, on the Tech Partners LV YouTube channel)*
+
 ---
 
 ## Why Crucible Exists
