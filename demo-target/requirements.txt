@@ -1,0 +1,1 @@
+# Pure Python 3 standard-library demo target (zero external dependencies required)

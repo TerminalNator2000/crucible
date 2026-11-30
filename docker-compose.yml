@@ -1,0 +1,15 @@
+services:
+  crucible:
+    build: .
+    container_name: crucible
+    ports:
+      - "8420:8420"
+    environment:
+      - CRUCIBLE_HOST=0.0.0.0
+      - CRUCIBLE_PORT=8420
+      - CRUCIBLE_DATA_DIR=/data
+    volumes:
+      - crucible_data:/data
+
+volumes:
+  crucible_data:
